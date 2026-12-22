@@ -1,0 +1,84 @@
+{
+    "ratios": {
+        "waist_to_hip_label": "Waist-to-hip",
+        "waist_to_hip_hint": "Lower = more defined waist",
+        "chest_to_hip_label": "Chest-to-hip",
+        "chest_to_hip_hint": "Close to 1 = balanced"
+    },
+    "shapes": {
+        "female": [
+            {
+                "id": "hourglass",
+                "name": "Hourglass",
+                "short_name": "Hourglass",
+                "description": "Chest and hips are balanced, with a clearly defined waist.",
+                "why_template": "Chest {chest} and hips {hips} are within {diff_pct}% of each other, and your waist is {waist_diff_pct}% smaller than your hips. That is the Hourglass signature."
+            },
+            {
+                "id": "rectangle",
+                "name": "Rectangle",
+                "short_name": "Rectangle",
+                "description": "Chest, waist, and hips are fairly uniform in width with subtle curves.",
+                "why_template": "Chest {chest}, waist {waist}, and hips {hips} stay within {diff_pct}% of each other, creating a balanced straight silhouette. That is the Rectangle signature."
+            },
+            {
+                "id": "pear",
+                "name": "Pear",
+                "short_name": "Pear",
+                "description": "Hips and thighs are fuller than your chest and shoulders.",
+                "why_template": "Your hips ({hips} cm) are {diff_pct}% wider than your chest ({chest} cm), with a defined waist of {waist} cm. That is the Pear signature."
+            },
+            {
+                "id": "invertedtri",
+                "name": "Inverted Triangle",
+                "short_name": "Inverted Tri.",
+                "description": "Shoulders and chest are noticeably broader than your waist and hips.",
+                "why_template": "Your chest ({chest} cm) is {diff_pct}% broader than your hips ({hips} cm), tapering down toward your waist ({waist} cm). That is the Inverted Triangle signature."
+            },
+            {
+                "id": "apple",
+                "name": "Apple",
+                "short_name": "Apple",
+                "description": "Fullness is centered around the midsection with slender hips and legs.",
+                "why_template": "Your waist ({waist} cm) is closely aligned with or fuller than your chest ({chest} cm) and hips ({hips} cm) by {diff_pct}%. That is the Apple signature."
+            }
+        ],
+        "male": [
+            {
+                "id": "rectangle",
+                "name": "Rectangle",
+                "short_name": "Rectangle",
+                "description": "Shoulders, chest, and waist align in a straight, proportional frame.",
+                "why_template": "Chest {chest}, waist {waist}, and hips {hips} are within {diff_pct}% of each other, forming a straight athletic line. That is the Rectangle signature."
+            },
+            {
+                "id": "triangle",
+                "name": "Triangle",
+                "short_name": "Triangle",
+                "description": "Lower torso and hips are broader relative to the chest and shoulders.",
+                "why_template": "Your hips ({hips} cm) and waist ({waist} cm) are {diff_pct}% wider than your chest ({chest} cm). That is the Triangle signature."
+            },
+            {
+                "id": "invertedtri",
+                "name": "Inverted Triangle",
+                "short_name": "Inverted Tri.",
+                "description": "Broad shoulders and chest taper down to a noticeably narrower waist.",
+                "why_template": "Your chest ({chest} cm) is {diff_pct}% wider than your hips ({hips} cm), with a waist {waist_diff_pct}% narrower. That is the Inverted Triangle signature."
+            },
+            {
+                "id": "oval",
+                "name": "Oval",
+                "short_name": "Oval",
+                "description": "Fuller midsection with narrower shoulders and tapered lower body.",
+                "why_template": "Your waist ({waist} cm) sits fuller around the center compared to your chest ({chest} cm) and hips ({hips} cm) by {diff_pct}%. That is the Oval signature."
+            },
+            {
+                "id": "trapezoid",
+                "name": "Trapezoid",
+                "short_name": "Trapezoid",
+                "description": "Broad upper torso tapering moderately to a balanced waist and hips.",
+                "why_template": "Your chest ({chest} cm) and hips ({hips} cm) are well-proportioned within {diff_pct}%, with a waist {waist_diff_pct}% trimmer. That is the Trapezoid signature."
+            }
+        ]
+    }
+}

@@ -1,0 +1,162 @@
+[
+    {
+        "gender": "male",
+        "body_shape": "Triangle",
+        "dos": [
+            "Structured overshirts and lightly padded blazers",
+            "Vertical-striped shirts to lengthen the torso",
+            "Color-block or chest-detailed polos",
+            "Dark straight-fit trousers and jeans"
+        ],
+        "donts": [
+            "Tight, clingy polos or thin-fabric shirts",
+            "Skinny or heavily tapered trousers",
+            "Bright, eye-catching belts around the waist",
+            "Light-colored or patterned bottoms"
+        ]
+    },
+    {
+        "gender": "female",
+        "body_shape": "Pear",
+        "dos": [
+            "Boat-neck and off-shoulder tops to broaden shoulders",
+            "Cropped jackets that end above the hip line",
+            "Dark-wash wide-leg or flare trousers",
+            "Fit-and-flare and A-line skirts"
+        ],
+        "donts": [
+            "Skinny or tapered pants that highlight hip width",
+            "Tight pencil skirts and bodycon bottoms",
+            "Tops or jackets ending at the widest part of your hips",
+            "Loud patterns or large pockets on the lower half"
+        ]
+    },
+    {
+        "gender": "male",
+        "body_shape": "Rectangle",
+        "dos": [
+            "Structured blazers and overshirts with chest pockets",
+            "Layered outfits like crew sweaters over collared shirts",
+            "Horizontal chest stripes and raglan sleeves",
+            "Straight-fit jeans and flat-front trousers"
+        ],
+        "donts": [
+            "Deep V-neck tees or sleeveless tanks",
+            "Unstructured jackets with zero shoulder definition",
+            "Long, loose, single-layer shirts that look boxy",
+            "Tapered skinny pants that emphasize a straight torso"
+        ]
+    },
+    {
+        "gender": "male",
+        "body_shape": "Trapezoid",
+        "dos": [
+            "Tailored crew-neck tees and slim-fit Oxford shirts",
+            "Single-breasted suits with medium-width lapels",
+            "Mid-rise slim or straight-fit chinos",
+            "Lightweight knit polos that follow your natural taper"
+        ],
+        "donts": [
+            "Extreme baggy or oversized fits that hide your frame",
+            "Heavy shoulder padding on jackets and blazers",
+            "Super-skinny jeans that unbalance your upper body",
+            "Boxy, untailored dress shirts"
+        ]
+    },
+    {
+        "gender": "female",
+        "body_shape": "Rectangle",
+        "dos": [
+            "Belted blazers and cinched-waist dresses",
+            "Sweetheart and ruffled necklines for upper dimension",
+            "High-waist mom jeans and pleated midi skirts",
+            "Cropped jackets and French-tucked tops"
+        ],
+        "donts": [
+            "Straight, shapeless shift dresses",
+            "Loose, untucked outfits from head to toe",
+            "Boxy tops made from stiff, rigid fabrics",
+            "Low-rise pants worn with untucked shirts"
+        ]
+    },
+    {
+        "gender": "male",
+        "body_shape": "Oval",
+        "dos": [
+            "Open overshirts and single-breasted structured blazers",
+            "Subtle vertical stripes and monochromatic dark outfits",
+            "Lightweight V-neck knits and breathable fabrics",
+            "Straight-fit trousers worn cleanly at the waist"
+        ],
+        "donts": [
+            "Clingy tops or bold horizontal stripes across the stomach",
+            "Double-breasted jackets that add bulk to the midsection",
+            "Skinny pants that make the upper body look wider",
+            "Heavy, stiff fabrics that bunch around the waist"
+        ]
+    },
+    {
+        "gender": "female",
+        "body_shape": "Apple",
+        "dos": [
+            "V-neck and empire-waist silhouettes",
+            "Open longline blazers and flowing cardigans",
+            "Breezy tunics in lightweight draping fabrics",
+            "High-rise straight or slim-straight ankle pants"
+        ],
+        "donts": [
+            "Clingy jersey tops that hug the midsection",
+            "Thick belts or high-contrast details at the waist",
+            "Low-rise trousers that cut into the stomach area",
+            "Crop tops or boxy, stiff-structured shirts"
+        ]
+    },
+    {
+        "gender": "female",
+        "body_shape": "Inverted Triangle",
+        "dos": [
+            "V-neck and scoop-neck tops to soften broad shoulders",
+            "Peplum tops and belted waists to create lower curves",
+            "Wide-leg, pleated, or flared trousers",
+            "Full A-line and tiered midi skirts"
+        ],
+        "donts": [
+            "Boat-neck, halter, or off-shoulder necklines",
+            "Padded shoulders, puff sleeves, and shoulder ruffles",
+            "Skinny jeans that make legs look disproportionately narrow",
+            "Bright horizontal stripes across the chest"
+        ]
+    },
+    {
+        "gender": "female",
+        "body_shape": "Hourglass",
+        "dos": [
+            "Wrap and belted tops that follow your waist",
+            "High-waist trousers and pencil skirts",
+            "Tailored blazers with a nipped waist",
+            "Soft fabrics that drape, like crepe and jersey"
+        ],
+        "donts": [
+            "Boxy or oversized tops that hide your waist",
+            "Shapeless shift dresses without waist definition",
+            "Wide belts worn low on the hips",
+            "Stiff, heavy fabrics that add extra bulk"
+        ]
+    },
+    {
+        "gender": "male",
+        "body_shape": "Inverted Triangle",
+        "dos": [
+            "Lightweight V-neck knits and soft cotton polos",
+            "Unstructured, soft-shoulder blazers",
+            "Straight, relaxed-tapered, or pleated trousers",
+            "Lighter-colored bottoms paired with darker tops"
+        ],
+        "donts": [
+            "Structured jackets with thick shoulder pads",
+            "Boat-neck tops or wide horizontal chest stripes",
+            "Skinny jeans that create a top-heavy silhouette",
+            "Bulky chest pockets or heavy upper-body layering"
+        ]
+    }
+]
